@@ -245,13 +245,19 @@ python src/house_price_prediction.py
 # Week 3 — Iris clustering + PCA
 python src/iris_clustering.py
 
+# Week 4 — customer segmentation capstone
+python src/customer_segmentation.py
+
+# Week 4 — SVM evaluation practice
+python src/svm_model_optimization.py
+
 # Tests
 python -m pytest -q
 \`\`\`
 
 ## 🧪 Quality checks
 
-GitHub Actions runs the Week 1 preprocessing, Week 2 Titanic classification, and unit tests on pushes and pull requests. The housing pipeline is tested with a generated fixture; the full Kaggle run requires the separately downloaded competition data.
+GitHub Actions runs the Week 1 preprocessing, Week 2 Titanic classification, Week 3 Iris clustering, Week 4 customer segmentation, Week 4 SVM optimization, and the full pytest suite on pushes and pull requests. The latest complete workflow passed. The housing pipeline is tested with a generated fixture; the full Kaggle run requires the separately downloaded competition data.
 
 ## 📁 Project structure
 
