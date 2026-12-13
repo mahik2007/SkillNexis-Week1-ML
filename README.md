@@ -99,7 +99,7 @@ flowchart TD
   <img src="outputs/week2/house_prices/actual_vs_predicted.png" width="75%" alt="House prices actual versus predicted plot">
 </p>
 
-[House price model](src/house_price_prediction.py)
+[House price model](src/house_price_prediction.py) · [House price notebook](notebooks/week2_house_price_walkthrough.ipynb)
 
 **Dataset setup:** Download <code>train.csv</code> from the [official Kaggle competition](https://www.kaggle.com/competitions/house-prices-advanced-regression-techniques/data) and place it at:
 
