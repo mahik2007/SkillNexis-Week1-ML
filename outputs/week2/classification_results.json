@@ -1,0 +1,127 @@
+{
+  "dataset_rows": 891,
+  "features": [
+    "pclass",
+    "sex",
+    "age",
+    "sibsp",
+    "parch",
+    "fare",
+    "embarked"
+  ],
+  "train_rows": 712,
+  "test_rows": 179,
+  "logistic_regression_confusion_matrix": [
+    [
+      98,
+      12
+    ],
+    [
+      23,
+      46
+    ]
+  ],
+  "models": {
+    "Logistic Regression": {
+      "accuracy": 0.8044692737430168,
+      "precision": 0.7931034482758621,
+      "recall": 0.6666666666666666,
+      "f1_score": 0.7244094488188977
+    },
+    "Decision Tree (default)": {
+      "accuracy": 0.8156424581005587,
+      "precision": 0.7903225806451613,
+      "recall": 0.7101449275362319,
+      "f1_score": 0.7480916030534351
+    },
+    "K-Nearest Neighbors": {
+      "accuracy": 0.8156424581005587,
+      "precision": 0.8,
+      "recall": 0.6956521739130435,
+      "f1_score": 0.7441860465116279
+    },
+    "Decision Tree (tuned)": {
+      "accuracy": 0.8156424581005587,
+      "precision": 0.8103448275862069,
+      "recall": 0.6811594202898551,
+      "f1_score": 0.7401574803149606
+    }
+  },
+  "decision_tree_depth_cv": [
+    {
+      "max_depth": 1,
+      "mean_cv_accuracy": 0.7893627499261302,
+      "std_cv_accuracy": 0.015479630719098556
+    },
+    {
+      "max_depth": 2,
+      "mean_cv_accuracy": 0.7949965527430317,
+      "std_cv_accuracy": 0.018959834019847445
+    },
+    {
+      "max_depth": 3,
+      "mean_cv_accuracy": 0.8076627597754358,
+      "std_cv_accuracy": 0.030709585290036392
+    },
+    {
+      "max_depth": 4,
+      "mean_cv_accuracy": 0.8174825174825175,
+      "std_cv_accuracy": 0.03307907146264574
+    },
+    {
+      "max_depth": 5,
+      "mean_cv_accuracy": 0.816083916083916,
+      "std_cv_accuracy": 0.02547177065194184
+    },
+    {
+      "max_depth": 6,
+      "mean_cv_accuracy": 0.8104895104895105,
+      "std_cv_accuracy": 0.03077280582164759
+    },
+    {
+      "max_depth": 8,
+      "mean_cv_accuracy": 0.8189303654092388,
+      "std_cv_accuracy": 0.03359282383983927
+    },
+    {
+      "max_depth": 10,
+      "mean_cv_accuracy": 0.8063134049049541,
+      "std_cv_accuracy": 0.047199296895938374
+    },
+    {
+      "max_depth": "None",
+      "mean_cv_accuracy": 0.778193637348567,
+      "std_cv_accuracy": 0.03638067391194634
+    }
+  ],
+  "selected_max_depth": 8,
+  "selected_depth_cv_accuracy": 0.8189303654092388,
+  "logistic_regression_classification_report": {
+    "0": {
+      "precision": 0.8099173553719008,
+      "recall": 0.8909090909090909,
+      "f1-score": 0.8484848484848485,
+      "support": 110.0
+    },
+    "1": {
+      "precision": 0.7931034482758621,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.7244094488188977,
+      "support": 69.0
+    },
+    "accuracy": 0.8044692737430168,
+    "macro avg": {
+      "precision": 0.8015104018238814,
+      "recall": 0.7787878787878788,
+      "f1-score": 0.7864471486518732,
+      "support": 179.0
+    },
+    "weighted avg": {
+      "precision": 0.8034360168823663,
+      "recall": 0.8044692737430168,
+      "f1-score": 0.8006569011275826,
+      "support": 179.0
+    }
+  },
+  "note": "Preprocessing is fitted inside each pipeline on training folds only."
+}
