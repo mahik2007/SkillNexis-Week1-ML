@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://img.shields.io/badge/SKILL_NEXIS-WEEK_01_%2B_03-7C3AED?style=for-the-badge&labelColor=111827" />
+  <img src="https://img.shields.io/badge/SKILL_NEXIS-WEEK_01_%2B_04-7C3AED?style=for-the-badge&labelColor=111827" />
   <img src="https://img.shields.io/badge/MACHINE_LEARNING-PYTHON-2563EB?style=for-the-badge&labelColor=111827" />
 </p>
 
@@ -160,6 +160,65 @@ flowchart TD
 </p>
 
 [Week 3 implementation](src/iris_clustering.py) · [Jupyter walkthrough](notebooks/week3_iris_clustering.ipynb) · [Metrics](outputs/week3/clustering_metrics.json) · [Results report](outputs/week3/model_report.md)
+
+## 05 · Customer Insights — Major Capstone
+
+<sub>Week 4 · Mall Customers · K-Means · Business analytics</sub>
+
+A customer segmentation study that groups mall customers by age, annual income and spending score. The labels describe each cluster's average spending tier; they are not pre-existing target labels.
+
+```mermaid
+flowchart TD
+    A["Mall Customers CSV"] --> B["Validate · clean · inspect"]
+    B --> C["Select Age · Income · Spending"]
+    C --> D["StandardScaler"]
+    D --> E["Elbow + silhouette diagnostics"]
+    E --> F["K-Means · K = 5"]
+    F --> G["Cluster profiles + spending tiers"]
+    G --> H["Charts · business insights"]
+    H --> I["Save model with joblib"]
+```
+
+**Outputs**
+- Cluster profiles and customer-level segment assignments.
+- Elbow, income-vs-spending, age-vs-spending and 3D cluster charts.
+- Silhouette, Davies–Bouldin and Calinski–Harabasz metrics.
+- Reusable saved K-Means + scaler pipeline.
+
+<p align="center">
+  <img src="outputs/week4/customer_segmentation/figures/income_spending_clusters.svg" width="48%" alt="Mall customer segments by income and spending">
+  <img src="outputs/week4/customer_segmentation/figures/age_spending_clusters.svg" width="48%" alt="Mall customer segments by age and spending">
+</p>
+<p align="center">
+  <img src="outputs/week4/customer_segmentation/figures/elbow_method.svg" width="65%" alt="Elbow method">
+</p>
+
+[Segmentation source](src/customer_segmentation.py) · [Notebook](notebooks/week4_customer_segmentation.ipynb) · [Results report](outputs/week4/customer_segmentation/model_report.md)
+
+## 06 · SVM Model Evaluation & Optimization
+
+<sub>Week 4 · Practice set · Wine dataset · Cross-validation · GridSearchCV</sub>
+
+```mermaid
+flowchart TD
+    A["Wine classification dataset"] --> B["Stratified train / test split"]
+    B --> C["StandardScaler + SVM Pipeline"]
+    C --> D["5-fold cross_val_score"]
+    C --> E["GridSearchCV: C · kernel · gamma"]
+    E --> F["Best estimator"]
+    F --> G["Held-out test evaluation"]
+    G --> H["Save / reload with joblib"]
+    H --> I["Predict unseen row"]
+```
+
+- Uses a scikit-learn built-in dataset so the exercise is reproducible without another download.
+- Keeps scaling inside the pipeline to avoid data leakage.
+- Reports baseline cross-validation, tuned CV and held-out test accuracy.
+- Saves and reloads the full fitted pipeline before prediction.
+
+[ SVM optimization source ](src/svm_model_optimization.py) · [Notebook](notebooks/week4_svm_optimization.ipynb) · [Evaluation report](outputs/week4/svm_optimization/model_report.md)
+
+> **Video note:** The supplied beginner walkthrough demonstrates an Olympic medal prediction example using Linear Regression. It is treated as an end-to-end workflow reference; the capstone follows the three choices in the Week 4 assignment PDF.
 
 ## ▶️ Run locally
 
