@@ -7,7 +7,7 @@ on:
     branches: [main]
 
 concurrency:
-  group: week1-week3-ml-checks
+  group: week1-week4-ml-checks
   cancel-in-progress: true
 
 permissions:
@@ -33,6 +33,10 @@ jobs:
         run: python src/titanic_classification.py
       - name: Run Week 3 Iris clustering
         run: python src/iris_clustering.py
+      - name: Run Week 4 customer segmentation
+        run: python src/customer_segmentation.py
+      - name: Run Week 4 SVM optimization practice
+        run: python src/svm_model_optimization.py
       - name: Run unit tests
         run: python -m pytest -q
       - name: Commit generated assignment outputs
@@ -43,8 +47,9 @@ jobs:
           git add -f data/processed/titanic_cleaned.csv outputs/dataset_summary.txt outputs/figures/age_distribution.png
           git add -f outputs/week2/
           git add -f outputs/week3/
+          git add -f outputs/week4/
           if ! git diff --cached --quiet; then
-            git commit -m "Add generated Week 1 and Week 2 assignment outputs"
+            git commit -m "Add generated Week 1–4 assignment outputs"
             git pull --rebase origin main
             git push
           fi
