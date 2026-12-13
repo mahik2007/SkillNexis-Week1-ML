@@ -1,153 +1,162 @@
 <p align="center">
-  <img src="https://img.shields.io/badge/SKILL_NEXIS-WEEK_01-7C3AED?style=for-the-badge&labelColor=111827" />
+  <img src="https://img.shields.io/badge/SKILL_NEXIS-WEEK_01_%2B_02-7C3AED?style=for-the-badge&labelColor=111827" />
   <img src="https://img.shields.io/badge/MACHINE_LEARNING-PYTHON-2563EB?style=for-the-badge&labelColor=111827" />
 </p>
 
-<h1 align="center">Titanic Data Lab ⚓</h1>
-
+<h1 align="center">Machine Learning Lab ⚡</h1>
 <p align="center">
-  <b>From raw passenger data to a clean, analysis-ready dataset.</b><br>
-  Week 01 · Machine Learning & AI Internship · Skill Nexis
+  <b>Data preparation · Classification · Regression</b><br>
+  Skill Nexis · Machine Learning & AI Internship
 </p>
 
 <p align="center">
-  <a href="https://github.com/mahik2007/SkillNexis-Week1-ML/actions/workflows/tests.yml"><img src="https://img.shields.io/github/actions/workflow/status/mahik2007/SkillNexis-Week1-ML/tests.yml?style=flat&logo=githubactions&label=CI" alt="CI status"></a>
-  <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat&logo=python&logoColor=white" alt="Python 3.10+">
-  <img src="https://img.shields.io/badge/Pandas-Data%20Wrangling-150458?style=flat&logo=pandas&logoColor=white" alt="Pandas">
-  <img src="https://img.shields.io/badge/scikit--learn-Preprocessing-F7931E?style=flat&logo=scikitlearn&logoColor=white" alt="scikit-learn">
-  <img src="https://img.shields.io/badge/Tests-Pytest-0A9EDC?style=flat&logo=pytest&logoColor=white" alt="Pytest">
+  <a href="https://github.com/mahik2007/SkillNexis-Week1-ML/actions/workflows/tests.yml"><img src="https://img.shields.io/github/actions/workflow/status/mahik2007/SkillNexis-Week1-ML/tests.yml?style=flat&logo=githubactions&label=CI" alt="CI"></a>
+  <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white">
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white">
+  <img src="https://img.shields.io/badge/Tests-Pytest-0A9EDC?style=flat&logo=pytest">
 </p>
 
 ---
 
-## 🧭 Project at a glance
+## 🗺️ Learning roadmap
 
-<table>
-  <tr>
-    <td align="center"><h2>891</h2><sub>Passenger records</sub></td>
-    <td align="center"><h2>15</h2><sub>Source columns</sub></td>
-    <td align="center"><h2>2</h2><sub>Encoding methods</sub></td>
-    <td align="center"><h2>1</h2><sub>Cleaned dataset</sub></td>
-  </tr>
-</table>
+\`\`\`mermaid
+flowchart LR
+    A["01 · Data preparation"] --> B["02 · Classification"]
+    B --> C["03 · Regression"]
+    A1["Titanic cleaning"] -.-> A
+    B1["Logistic · Tree · KNN"] -.-> B
+    C1["House price prediction"] -.-> C
+\`\`\`
 
-<p align="center">
-  <b>Core task:</b> inspect · clean · encode · visualise · export
-</p>
+## 01 · Titanic Data Preparation
 
-## ⚙️ Preprocessing pipeline
+<sub>Week 1 · Pandas · missing values · categorical encoding · visualisation</sub>
 
 \`\`\`mermaid
 flowchart TD
-    A[📂 Titanic CSV<br/>891 × 15] --> B[🔎 Inspect<br/>head · info · describe]
-    B --> C[🧩 Missing-value analysis]
-    C --> D[🧮 Numeric columns<br/>Median imputation]
-    C --> E[🏷️ Categorical columns<br/>Mode imputation]
-    D --> F[🔤 Encode categories]
-    E --> F
-    F --> G[LabelEncoder<br/>Sex]
-    F --> H[OneHotEncoder<br/>Embarked]
-    G --> I[📊 Age distribution]
-    H --> I
-    I --> J[📦 Export cleaned CSV]
-    J --> K[✅ Ready for next ML step]
+    A["Titanic CSV"] --> B["Inspect data"]
+    B --> C["Handle missing values"]
+    C --> D["Median + mode imputation"]
+    D --> E["Label + one-hot encoding"]
+    E --> F["Visualise & export"]
 \`\`\`
 
-## 🧪 What happens to the data?
+[Preprocessing script](src/titanic_preprocessing.py) · [Week 1 notebook](notebooks/week1_walkthrough.ipynb)
 
-| Step | Method | Result |
-|:--|:--|:--|
-| Inspect | Pandas | Shape, types, statistics, null counts |
-| Fill numbers | Median | Missing numeric values handled |
-| Fill categories | Mode | Missing categorical values handled |
-| Encode \`sex\` | LabelEncoder | Numeric category labels |
-| Encode \`embarked\` | OneHotEncoder | Separate indicator columns |
-| Visualise | Matplotlib | Age distribution before/after |
-| Export | CSV | Cleaned dataset |
+## 02 · Titanic Survival Classification
 
-## 📈 Visual output
+<sub>Week 2 · Logistic Regression · Decision Tree · KNN</sub>
+
+\`\`\`mermaid
+flowchart TD
+    A["Titanic dataset"] --> B["Select features + target"]
+    B --> C["Stratified train/test split"]
+    C --> D["Impute · scale · encode"]
+    D --> E["Train Logistic Regression"]
+    D --> F["Train Decision Tree"]
+    D --> G["Train KNN"]
+    F --> H["Tune max_depth with 5-fold CV"]
+    E --> I["Accuracy · precision · recall · F1"]
+    F --> I
+    G --> I
+    H --> I
+    I --> J["Confusion matrix + comparison"]
+\`\`\`
+
+**Model evaluation**
+- Logistic Regression: confusion matrix and classification metrics.
+- Decision Tree vs KNN: held-out test accuracy comparison.
+- Decision Tree: <code>max_depth</code> selected using cross-validation on training data.
 
 <p align="center">
-  <a href="outputs/figures/age_distribution.png">
-    <img src="outputs/figures/age_distribution.png" width="88%" alt="Titanic passenger age distribution before and after median imputation">
-  </a>
-  <br>
-  <sub>Generated by <code>src/titanic_preprocessing.py</code></sub>
+  <img src="outputs/week2/figures/logistic_confusion_matrix.png" width="47%" alt="Logistic Regression confusion matrix">
+  <img src="outputs/week2/figures/model_accuracy_comparison.png" width="47%" alt="Classification model accuracy comparison">
+</p>
+<p align="center">
+  <img src="outputs/week2/figures/decision_tree_depth_tuning.png" width="70%" alt="Decision Tree max depth cross-validation tuning">
 </p>
 
-<details>
-  <summary><b>📁 Explore generated deliverables</b></summary>
+[Classification script](src/titanic_classification.py) · [Week 2 notebook](notebooks/week2_classification_walkthrough.ipynb) · [Metrics JSON](outputs/week2/classification_results.json)
 
-  - [Cleaned Titanic dataset](data/processed/titanic_cleaned.csv)
-  - [Dataset inspection report](outputs/dataset_summary.txt)
-  - [Age distribution chart](outputs/figures/age_distribution.png)
-</details>
+## 03 · House Price Prediction
 
-## 🚀 Run it locally
+<sub>Week 2 mini-project · Kaggle Ames Housing · Linear Regression</sub>
+
+\`\`\`mermaid
+flowchart TD
+    A["Kaggle train.csv"] --> B["Inspect features + SalePrice"]
+    B --> C["80 / 20 train-test split"]
+    C --> D["Impute + one-hot encode"]
+    D --> E["Fit Linear Regression"]
+    E --> F["Predict SalePrice"]
+    F --> G["R² · MAE · RMSE"]
+    F --> H["Actual vs predicted plot"]
+\`\`\`
+
+<p align="center">
+  <img src="outputs/week2/house_prices/actual_vs_predicted.png" width="75%" alt="House prices actual versus predicted plot">
+</p>
+
+[House price model](src/house_price_prediction.py)
+
+**Dataset setup:** Download <code>train.csv</code> from the [official Kaggle competition](https://www.kaggle.com/competitions/house-prices-advanced-regression-techniques/data) and place it at:
+
+\`\`\`text
+data/raw/house_prices/train.csv
+\`\`\`
+
+The Kaggle competition data is intentionally not committed to this public repository. Download it through your own Kaggle account and follow the competition's data rules.
+
+## ▶️ Run locally
 
 \`\`\`bash
 git clone https://github.com/mahik2007/SkillNexis-Week1-ML.git
 cd SkillNexis-Week1-ML
 
 python -m venv .venv
-
-# Windows
-.venv\Scripts\activate
-
-# macOS / Linux
-source .venv/bin/activate
+# Windows: .venv\Scripts\activate
+# macOS/Linux: source .venv/bin/activate
 
 pip install -r requirements.txt
+
+# Week 1
 python src/titanic_preprocessing.py
-\`\`\`
 
-## 🧠 Extra practice · Linear Regression
+# Week 2 — classification
+python src/titanic_classification.py
 
-\`\`\`mermaid
-flowchart LR
-    A[Housing sample data] --> B[Train / test split]
-    B --> C[Fit LinearRegression]
-    C --> D[Predict prices]
-    D --> E[Evaluate<br/>R² · MAE]
-    E --> F[Regression plot]
-\`\`\`
+# Week 2 — house prices (after adding Kaggle train.csv)
+python src/house_price_prediction.py
 
-\`\`\`bash
-python src/linear_regression_practice.py
-\`\`\`
-
-<sub>Uses a small synthetic practice dataset; values are illustrative, not real market prices.</sub>
-
-## ✅ Quality checks
-
-\`\`\`bash
+# Tests
 python -m pytest -q
 \`\`\`
 
-<p align="center">
-  <a href="https://github.com/mahik2007/SkillNexis-Week1-ML/actions/workflows/tests.yml">
-    <img src="https://img.shields.io/badge/GitHub_Actions-Automated_checks-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions">
-  </a>
-</p>
+## 🧪 Quality checks
 
-## 🗂️ Repository map
+GitHub Actions runs the Week 1 preprocessing, Week 2 Titanic classification, and unit tests on pushes and pull requests. The housing pipeline is tested with a generated fixture; the full Kaggle run requires the separately downloaded competition data.
+
+## 📁 Project structure
 
 \`\`\`text
-SkillNexis-Week1-ML/
-├── data/
-│   ├── raw/titanic.csv
-│   ├── processed/titanic_cleaned.csv
-│   └── housing_sample.csv
-├── notebooks/week1_walkthrough.ipynb
-├── outputs/
-│   ├── figures/age_distribution.png
-│   └── dataset_summary.txt
-├── src/
-│   ├── titanic_preprocessing.py
-│   └── linear_regression_practice.py
-├── tests/test_preprocessing.py
-├── requirements.txt
-└── README.md
+data/
+├── raw/titanic.csv
+└── raw/house_prices/       # Kaggle data: local only
+notebooks/
+├── week1_walkthrough.ipynb
+└── week2_classification_walkthrough.ipynb
+src/
+├── titanic_preprocessing.py
+├── titanic_classification.py
+├── house_price_prediction.py
+└── linear_regression_practice.py
+tests/
+├── test_preprocessing.py
+├── test_classification.py
+└── test_house_prices.py
+outputs/                    # Generated reports, metrics & plots
 \`\`\`
 
 ---
@@ -157,5 +166,5 @@ SkillNexis-Week1-ML/
   BS–MS · Artificial Intelligence & Cybersecurity · IIT Patna
   <br><br>
   <a href="https://github.com/mahik2007">GitHub</a> ·
-  <a href="https://www.youtube.com/watch?v=7eh4d6sabA0">Week 1 Learning Reference</a>
+  <a href="https://www.youtube.com/watch?v=VCJdg7YBbAQ">Week 2 learning video</a>
 </p>
