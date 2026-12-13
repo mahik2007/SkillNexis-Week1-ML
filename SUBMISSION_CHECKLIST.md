@@ -28,3 +28,21 @@
 - [ ] Run `python -m pytest -q`.
 - [ ] Read the README and be ready to explain the preprocessing, model choices, train/test split, confusion matrix, accuracy, max_depth tuning, R², MAE, RMSE, K-Means, PCA, ARI, and silhouette score.
 - [ ] Submit the public repository URL in Skill Nexis.
+
+
+## Week 4 — Major capstone: Customer Segmentation
+- [ ] Review the Mall Customers dataset and cleaning checks.
+- [ ] Explain why CustomerID is excluded from clustering.
+- [ ] Explain StandardScaler, K-Means, inertia and silhouette score.
+- [ ] Review the elbow plot and selected K=5.
+- [ ] Interpret cluster profiles and the Low / Medium / High spending tiers.
+- [ ] Review the age, income/spending and 3D visualisations.
+- [ ] Run `python src/customer_segmentation.py` and inspect the saved Joblib model.
+
+## Week 4 — Model evaluation practice
+- [ ] Run `python src/svm_model_optimization.py`.
+- [ ] Explain the purpose of `cross_val_score` and 5-fold stratified CV.
+- [ ] Explain the SVM parameters tuned by `GridSearchCV`.
+- [ ] Compare baseline CV, best CV and held-out test accuracy.
+- [ ] Verify the saved model can be loaded and predict a new row.
+- [ ] Run `python -m pytest -q` and check GitHub Actions.
