@@ -5,7 +5,7 @@
 
 <h1 align="center">Machine Learning Lab ⚡</h1>
 <p align="center">
-  <b>Data preparation · Classification · Regression</b><br>
+  <b>Data preparation · Classification · Regression · Unsupervised ML</b><br>
   Skill Nexis · Machine Learning & AI Internship
 </p>
 
@@ -24,11 +24,12 @@
 \`\`\`mermaid
 flowchart LR
     A["01 · Data preparation"] --> B["02 · Classification"]
-    B --> C["03 · Regression"] --> D["04 · Clustering + PCA"]
+    B --> C["03 · Regression"] --> D["04 · Clustering + PCA"] --> E["05 · Customer segmentation + SVM"]
     A1["Titanic cleaning"] -.-> A
     B1["Logistic · Tree · KNN"] -.-> B
     C1["House price prediction"] -.-> C
     D1["Iris · K-Means · PCA"] -.-> D
+    E1["Mall customers · K-Means · SVM tuning"] -.-> E
 \`\`\`
 
 ## 01 · Titanic Data Preparation
