@@ -96,8 +96,22 @@ flowchart TD
 \`\`\`
 
 <p align="center">
-  <img src="outputs/week2/house_prices/actual_vs_predicted.png" width="75%" alt="House prices actual versus predicted plot">
+  <img src="outputs/week2/house_prices/actual_vs_predicted.svg" width="75%" alt="House prices actual versus predicted plot">
 </p>
+<p align="center">
+  <img src="outputs/week2/house_prices/residuals.svg" width="75%" alt="House price regression residual plot">
+</p>
+
+**Actual Kaggle run · 1,460 rows · 79 features · 80/20 split**
+
+| Metric | Held-out test result |
+|:--|--:|
+| R² | **0.8723** |
+| MAE | **$20,470.60** |
+| RMSE | **$31,293.39** |
+
+[Evaluation report](outputs/week2/house_prices/model_report.md) · [Metrics JSON](outputs/week2/house_prices/regression_metrics.json) · [Test predictions](outputs/week2/house_prices/test_predictions.csv)
+
 
 [House price model](src/house_price_prediction.py) · [House price notebook](notebooks/week2_house_price_walkthrough.ipynb)
 
