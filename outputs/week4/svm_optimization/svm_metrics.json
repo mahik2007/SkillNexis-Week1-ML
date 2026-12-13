@@ -1,0 +1,22 @@
+{
+  "dataset": "scikit-learn Wine recognition dataset",
+  "samples": 178,
+  "features": 13,
+  "train_samples": 142,
+  "test_samples": 36,
+  "baseline_cross_val_accuracy_mean": 0.9862068965517242,
+  "baseline_cross_val_accuracy_std": 0.01689303270884948,
+  "best_parameters": {
+    "svc__C": 10,
+    "svc__gamma": "scale",
+    "svc__kernel": "rbf"
+  },
+  "best_grid_search_cv_accuracy": 0.993103448275862,
+  "held_out_test_accuracy": 0.9444444444444444,
+  "model_save_load_prediction_verified": true,
+  "classes": [
+    "class_0",
+    "class_1",
+    "class_2"
+  ]
+}

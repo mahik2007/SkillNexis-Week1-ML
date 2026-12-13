@@ -1,0 +1,80 @@
+{
+  "dataset": "Mall Customers",
+  "rows_after_cleaning": 200,
+  "features": [
+    "Age",
+    "Annual Income (k$)",
+    "Spending Score (1-100)"
+  ],
+  "clusters": 5,
+  "random_state": 42,
+  "inertia_by_k": {
+    "2": 389.3861889564371,
+    "3": 295.2122461555488,
+    "4": 205.22514747675922,
+    "5": 168.24758017556837,
+    "6": 133.86833362685582,
+    "7": 117.01155455889811,
+    "8": 103.82857758796288
+  },
+  "silhouette_by_k": {
+    "2": 0.33547192894004574,
+    "3": 0.357793388710272,
+    "4": 0.4039582785148566,
+    "5": 0.41664341513732767,
+    "6": 0.42742814991580175,
+    "7": 0.417231894954916,
+    "8": 0.4086811760366162
+  },
+  "selected_k_silhouette": 0.41664341513732767,
+  "davies_bouldin_score": 0.874551051002418,
+  "calinski_harabasz_score": 125.10094020060954,
+  "spending_tier_thresholds": {
+    "low": "< 40",
+    "medium": "40\u201360",
+    "high": "> 60"
+  },
+  "cluster_profiles": [
+    {
+      "Cluster": 0,
+      "Customers": 20,
+      "Average_Age": 46.25,
+      "Average_Annual_Income": 26.75,
+      "Average_Spending_Score": 18.35,
+      "Spending_Tier": "Low Spenders"
+    },
+    {
+      "Cluster": 1,
+      "Customers": 54,
+      "Average_Age": 25.185185185185187,
+      "Average_Annual_Income": 41.092592592592595,
+      "Average_Spending_Score": 62.24074074074074,
+      "Spending_Tier": "High Spenders"
+    },
+    {
+      "Cluster": 2,
+      "Customers": 40,
+      "Average_Age": 32.875,
+      "Average_Annual_Income": 86.1,
+      "Average_Spending_Score": 81.525,
+      "Spending_Tier": "High Spenders"
+    },
+    {
+      "Cluster": 3,
+      "Customers": 39,
+      "Average_Age": 39.87179487179487,
+      "Average_Annual_Income": 86.1025641025641,
+      "Average_Spending_Score": 19.358974358974358,
+      "Spending_Tier": "Low Spenders"
+    },
+    {
+      "Cluster": 4,
+      "Customers": 47,
+      "Average_Age": 55.638297872340424,
+      "Average_Annual_Income": 54.38297872340426,
+      "Average_Spending_Score": 48.851063829787236,
+      "Spending_Tier": "Medium Spenders"
+    }
+  ],
+  "model_save_load_verified": true
+}
