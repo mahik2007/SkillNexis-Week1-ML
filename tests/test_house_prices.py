@@ -20,4 +20,6 @@ def test_house_price_regression_pipeline_on_sample_data(tmp_path):
     assert metrics["test_rows"] == 12
     assert np.isfinite(metrics["r2_score"])
     assert (tmp_path / "actual_vs_predicted.png").exists()
+    assert (tmp_path / "actual_vs_predicted.svg").exists()
+    assert (tmp_path / "residuals.svg").exists()
     assert (tmp_path / "regression_metrics.json").exists()
