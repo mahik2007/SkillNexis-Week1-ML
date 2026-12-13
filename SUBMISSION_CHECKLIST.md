@@ -17,7 +17,14 @@
 - [ ] Run `python src/house_price_prediction.py`.
 - [ ] Review R², MAE, RMSE, and the actual-vs-predicted chart.
 
+## Week 3 — Iris clustering
+- [ ] Run `python src/iris_clustering.py`.
+- [ ] Verify K-Means uses `k=3` on the Iris dataset.
+- [ ] Review the cluster centres, PCA 2D scatter plots, and elbow curve.
+- [ ] Explain scaling, PCA explained variance, ARI, silhouette score, and why cluster IDs are arbitrary.
+- [ ] Verify the fitted pipeline can be saved and reloaded with joblib.
+
 ## Final checks
 - [ ] Run `python -m pytest -q`.
-- [ ] Read the README and be ready to explain the preprocessing, model choices, train/test split, confusion matrix, accuracy, max_depth tuning, R², MAE, and RMSE.
+- [ ] Read the README and be ready to explain the preprocessing, model choices, train/test split, confusion matrix, accuracy, max_depth tuning, R², MAE, RMSE, K-Means, PCA, ARI, and silhouette score.
 - [ ] Submit the public repository URL in Skill Nexis.
