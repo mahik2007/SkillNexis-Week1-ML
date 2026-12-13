@@ -29,6 +29,5 @@ These are evaluation results for one random 80/20 split, not a Kaggle leaderboar
 - `actual_vs_predicted.png` and `actual_vs_predicted.svg`
 - `residuals.png` and `residuals.svg`
 - `regression_metrics.json`
-- `test_predictions.csv`
 
 The raw Kaggle `train.csv` is excluded from the repository. Download it separately and place it at `data/raw/house_prices/train.csv` to reproduce the run.
