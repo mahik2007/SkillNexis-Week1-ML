@@ -255,24 +255,34 @@ GitHub Actions runs the Week 1 preprocessing, Week 2 Titanic classification, and
 
 ## 📁 Project structure
 
-\`\`\`text
+```text
 data/
 ├── raw/titanic.csv
+├── raw/Mall_Customers.csv
 └── raw/house_prices/       # Kaggle data: local only
 notebooks/
 ├── week1_walkthrough.ipynb
-└── week2_classification_walkthrough.ipynb
+├── week2_classification_walkthrough.ipynb
+├── week2_house_price_walkthrough.ipynb
+├── week3_iris_clustering.ipynb
+├── week4_customer_segmentation.ipynb
+└── week4_svm_optimization.ipynb
 src/
 ├── titanic_preprocessing.py
 ├── titanic_classification.py
 ├── house_price_prediction.py
-└── linear_regression_practice.py
+├── iris_clustering.py
+├── customer_segmentation.py
+└── svm_model_optimization.py
 tests/
 ├── test_preprocessing.py
 ├── test_classification.py
-└── test_house_prices.py
-outputs/                    # Generated reports, metrics & plots
-\`\`\`
+├── test_house_prices.py
+├── test_iris_clustering.py
+├── test_customer_segmentation.py
+└── test_svm_optimization.py
+outputs/                    # Generated reports, metrics, models & plots
+```
 
 ---
 
@@ -281,5 +291,5 @@ outputs/                    # Generated reports, metrics & plots
   BS–MS · Artificial Intelligence & Cybersecurity · IIT Patna
   <br><br>
   <a href="https://github.com/mahik2007">GitHub</a> ·
-  <a href="https://www.youtube.com/watch?v=VCJdg7YBbAQ">Week 2 learning video</a>
+  <a href="https://www.youtube.com/watch?v=VCJdg7YBbAQ">Week 2 learning video</a> · <a href="https://www.youtube.com/watch?v=Hr06nSA-qww">Week 4 project walkthrough</a>
 </p>
