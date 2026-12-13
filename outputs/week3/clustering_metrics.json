@@ -1,0 +1,81 @@
+{
+  "dataset": "Iris (scikit-learn built-in; UCI Iris data)",
+  "samples": 150,
+  "features": 4,
+  "feature_names": [
+    "sepal length (cm)",
+    "sepal width (cm)",
+    "petal length (cm)",
+    "petal width (cm)"
+  ],
+  "true_species": [
+    "setosa",
+    "versicolor",
+    "virginica"
+  ],
+  "n_clusters": 3,
+  "random_state": 42,
+  "scaling": "StandardScaler",
+  "pca_components": 2,
+  "pca_explained_variance_ratio": [
+    0.7296244541329991,
+    0.22850761786701745
+  ],
+  "pca_total_explained_variance": 0.9581320720000166,
+  "cluster_centers_scaled": [
+    [
+      -0.050219890957464625,
+      -0.8833764710715468,
+      0.34773781228311074,
+      0.28152729930666387
+    ],
+    [
+      -1.0145789685148416,
+      0.8532626802653814,
+      -1.3049873219363306,
+      -1.2548934902342017
+    ],
+    [
+      1.135970269074202,
+      0.08842167986218462,
+      0.9961545116130083,
+      1.0175261201799317
+    ]
+  ],
+  "cluster_centers_original_units": [
+    [
+      5.80188679245283,
+      2.6735849056603778,
+      4.369811320754717,
+      1.4132075471698113
+    ],
+    [
+      5.006,
+      3.4280000000000004,
+      1.461999999999998,
+      0.24600000000000055
+    ],
+    [
+      6.780851063829788,
+      3.095744680851064,
+      5.510638297872341,
+      1.9723404255319148
+    ]
+  ],
+  "elbow_inertia": {
+    "1": 600.0000000000001,
+    "2": 222.36170496502302,
+    "3": 139.82049635974982,
+    "4": 114.09254690403091,
+    "5": 90.92751382392049,
+    "6": 81.54439095511785,
+    "7": 72.63114382667189,
+    "8": 62.54060569578125
+  },
+  "adjusted_rand_index_4d": 0.6201351808870379,
+  "adjusted_rand_index_pca_2d": 0.6201351808870379,
+  "silhouette_score_4d": 0.45994823920518635,
+  "silhouette_score_pca_2d": 0.5091683341538228,
+  "model_save_load_verified": true,
+  "note": "Cluster IDs are arbitrary; ARI compares partitions without matching numeric IDs."
+}
