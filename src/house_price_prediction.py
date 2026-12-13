@@ -19,7 +19,7 @@ from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder
 
 ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_DATA_PATH = ROOT / "data" / "raw" / "house_prices_train.csv"
+DEFAULT_DATA_PATH = ROOT / "data" / "raw" / "house_prices" / "train.csv"
 OUTPUT_DIR = ROOT / "outputs" / "week2" / "house_prices"
 
 
@@ -35,7 +35,7 @@ def load_housing_data(path: Path = DEFAULT_DATA_PATH) -> pd.DataFrame:
         raise FileNotFoundError(
             f"Could not find {path}. Download train.csv from Kaggle's "
             "'House Prices - Advanced Regression Techniques' competition and "
-            "save it as data/raw/house_prices_train.csv. See README.md."
+            "save it as data/raw/house_prices/train.csv. See README.md."
         )
     data = pd.read_csv(path)
     if "SalePrice" not in data.columns:
