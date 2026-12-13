@@ -105,6 +105,7 @@ def train_and_evaluate(data: pd.DataFrame, output_dir: Path = OUTPUT_DIR) -> dic
     ax.set_title("Kaggle House Prices · Actual vs Predicted")
     fig.tight_layout()
     fig.savefig(output_dir / "actual_vs_predicted.png", dpi=160)
+    fig.savefig(output_dir / "actual_vs_predicted.svg", format="svg")
     plt.close(fig)
 
     residuals = y_test - predictions
@@ -116,6 +117,7 @@ def train_and_evaluate(data: pd.DataFrame, output_dir: Path = OUTPUT_DIR) -> dic
     ax.set_title("House Price Prediction · Residuals")
     fig.tight_layout()
     fig.savefig(output_dir / "residuals.png", dpi=160)
+    fig.savefig(output_dir / "residuals.svg", format="svg")
     plt.close(fig)
 
     (output_dir / "regression_metrics.json").write_text(
