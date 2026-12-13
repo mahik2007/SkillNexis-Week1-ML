@@ -8,7 +8,7 @@
 
 This repository contains my Week 1 practical work on data inspection, data cleaning, categorical encoding, visualisation, and beginner-level linear regression.
 
-The main assignment is a **Titanic dataset preprocessing project**. It prepares a dataset for later machine-learning work; it does **not** claim to train or evaluate a Titanic survival classifier.
+The main assignment is a **Titanic dataset preprocessing project**. It prepares the dataset for later machine-learning work; it does **not** claim to train or evaluate a Titanic survival classifier.
 
 ## Assignment coverage
 
@@ -30,7 +30,7 @@ The main assignment is a **Titanic dataset preprocessing project**. It prepares 
 .
 ├── data/
 │   ├── housing_sample.csv
-│   ├── raw/                  # Titanic CSV downloaded on first run
+│   ├── raw/titanic.csv
 │   └── processed/            # Generated cleaned CSV
 ├── notebooks/
 │   └── week1_walkthrough.ipynb
@@ -43,8 +43,7 @@ The main assignment is a **Titanic dataset preprocessing project**. It prepares 
 ├── tests/
 │   └── test_preprocessing.py
 ├── requirements.txt
-├── SUBMISSION_CHECKLIST.md
-└── .gitignore
+└── SUBMISSION_CHECKLIST.md
 ```
 
 ## Setup
@@ -71,9 +70,9 @@ From the repository root:
 python src/titanic_preprocessing.py
 ```
 
-On the first run, the script downloads the educational Titanic CSV from the public seaborn-data repository and saves it to `data/raw/titanic.csv`. An internet connection is required for that first download.
+The 891-row Titanic CSV is included in `data/raw/titanic.csv`, so the main assignment can run without downloading the dataset. If the file is removed, the loader can attempt to download the public copy from the seaborn-data repository.
 
-The script prints the first 10 records, dataframe information, descriptive statistics, and missing-value counts. It then imputes missing numeric values with the median, fills missing categorical values with the most frequent category, encodes `sex` and `embarked`, writes a before/after age histogram, and exports the cleaned CSV.
+The script prints the first 10 records, dataframe information, descriptive statistics, and missing-value counts. It then imputes missing numeric values with the median, fills missing categorical values with the most frequent category, encodes `sex` and `embarked`, writes an age-distribution chart, and exports the cleaned CSV.
 
 ### Generated outputs
 
@@ -94,10 +93,10 @@ This exercise uses `data/housing_sample.csv`, a small illustrative dataset creat
 ## Run tests
 
 ```bash
-pytest -q
+python -m pytest -q
 ```
 
-The preprocessing test checks that the cleaning function handles missing values and creates the expected encoded columns.
+The preprocessing test checks that the cleaning function handles missing values and creates the expected encoded columns. GitHub Actions also runs the end-to-end Titanic preprocessing script and unit test whenever code is pushed to `main` or a pull request targets `main`.
 
 ## Implementation notes
 
