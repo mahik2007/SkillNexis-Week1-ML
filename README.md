@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://img.shields.io/badge/SKILL_NEXIS-WEEK_01_%2B_02-7C3AED?style=for-the-badge&labelColor=111827" />
+  <img src="https://img.shields.io/badge/SKILL_NEXIS-WEEK_01_%2B_03-7C3AED?style=for-the-badge&labelColor=111827" />
   <img src="https://img.shields.io/badge/MACHINE_LEARNING-PYTHON-2563EB?style=for-the-badge&labelColor=111827" />
 </p>
 
@@ -24,10 +24,11 @@
 \`\`\`mermaid
 flowchart LR
     A["01 · Data preparation"] --> B["02 · Classification"]
-    B --> C["03 · Regression"]
+    B --> C["03 · Regression"] --> D["04 · Clustering + PCA"]
     A1["Titanic cleaning"] -.-> A
     B1["Logistic · Tree · KNN"] -.-> B
     C1["House price prediction"] -.-> C
+    D1["Iris · K-Means · PCA"] -.-> D
 \`\`\`
 
 ## 01 · Titanic Data Preparation
@@ -123,6 +124,43 @@ data/raw/house_prices/train.csv
 
 The Kaggle competition data is intentionally not committed to this public repository. Download it through your own Kaggle account and follow the competition's data rules.
 
+## 04 · Iris Flower Clustering
+
+<sub>Week 3 · Unsupervised learning · K-Means · PCA · model persistence</sub>
+
+```mermaid
+flowchart TD
+    A["Iris dataset · 150 rows"] --> B["StandardScaler"]
+    B --> C["K-Means · k = 3"]
+    B --> D["PCA · 4D → 2D"]
+    C --> E["Cluster assignments + centres"]
+    D --> F["2D visualisation"]
+    D --> G["K-Means on PCA space"]
+    E --> H["ARI + silhouette comparison"]
+    G --> H
+    F --> H
+    H --> I["Save / reload model with joblib"]
+```
+
+**Actual run results**
+
+| Metric | 4D K-Means | PCA 2D K-Means |
+|---|---:|---:|
+| Adjusted Rand Index | 0.6201 | 0.6201 |
+| Silhouette score | 0.4599 | 0.5092 |
+
+<sub>PCA retains **95.81%** of the standardised feature variance in two components. ARI compares partitions without assuming cluster IDs match species IDs.</sub>
+
+<p align="center">
+  <img src="outputs/week3/figures/kmeans_pca_clusters.svg" width="48%" alt="Iris K-Means clusters projected into PCA space">
+  <img src="outputs/week3/figures/true_species_pca.svg" width="48%" alt="Iris true species projected into PCA space">
+</p>
+<p align="center">
+  <img src="outputs/week3/figures/elbow_method.svg" width="70%" alt="K-Means elbow method">
+</p>
+
+[Week 3 implementation](src/iris_clustering.py) · [Jupyter walkthrough](notebooks/week3_iris_clustering.ipynb) · [Metrics](outputs/week3/clustering_metrics.json) · [Results report](outputs/week3/model_report.md)
+
 ## ▶️ Run locally
 
 \`\`\`bash
@@ -143,6 +181,9 @@ python src/titanic_classification.py
 
 # Week 2 — house prices (after adding Kaggle train.csv)
 python src/house_price_prediction.py
+
+# Week 3 — Iris clustering + PCA
+python src/iris_clustering.py
 
 # Tests
 python -m pytest -q
