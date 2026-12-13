@@ -110,7 +110,7 @@ flowchart TD
 | MAE | **$20,470.60** |
 | RMSE | **$31,293.39** |
 
-[Evaluation report](outputs/week2/house_prices/model_report.md) · [Metrics JSON](outputs/week2/house_prices/regression_metrics.json) · [Test predictions](outputs/week2/house_prices/test_predictions.csv)
+[Evaluation report](outputs/week2/house_prices/model_report.md) · [Metrics JSON](outputs/week2/house_prices/regression_metrics.json)
 
 
 [House price model](src/house_price_prediction.py) · [House price notebook](notebooks/week2_house_price_walkthrough.ipynb)
